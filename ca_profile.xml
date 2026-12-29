@@ -1,7 +1,7 @@
 <CommunityApplications>
   <!-- Required. About the maintainer, not about the apps. Markdown supported. -->
   <Profile>
-    I'm Oskar Stierand, the author of LuNetka: a live map of a home network with monitoring and outage alerts. I run it at home and at a cottage, and I share it as free software (AGPL-3.0-or-later).
+    I'm Oskar Stierand, the author of LuNetka: a live network map with monitoring, outage alerts and an optional AI assistant that answers questions about your network, made for home labs and self-hosters, from a single LAN to several sites. I run it across two sites next to TrueNAS, Home Assistant and Tailscale, and I share it as free software (AGPL-3.0-or-later).
   </Profile>
   <Icon>https://raw.githubusercontent.com/oskar-stierand/LuNetka/main/docs/brand/avatar-512.png</Icon>
   <WebPage>https://lunetka.com</WebPage>

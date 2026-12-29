@@ -4,7 +4,7 @@ Templates for [Unraid](https://unraid.net) Community Applications.
 
 | App | What it is |
 |---|---|
-| [LuNetka](https://github.com/oskar-stierand/LuNetka) | A live map of your home network with monitoring and outage alerts. Website: <https://lunetka.com> |
+| [LuNetka](https://github.com/oskar-stierand/LuNetka) | A live network map with monitoring and outage alerts, for home labs and self-hosters. Website: <https://lunetka.com> |
 
 ## Install without Community Applications
 
