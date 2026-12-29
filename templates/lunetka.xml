@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>LuNetka</Name>
+  <Repository>ghcr.io/oskar-stierand/lunetka:latest</Repository>
+  <Registry>https://github.com/oskar-stierand/LuNetka/pkgs/container/lunetka</Registry>
+  <Network>host</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/oskar-stierand/LuNetka/issues</Support>
+  <Project>https://github.com/oskar-stierand/LuNetka</Project>
+  <ReadMe>https://github.com/oskar-stierand/LuNetka#readme</ReadMe>
+  <Overview>LuNetka draws a live map of your home network: internet, router, switches and access points, and every device with its current state. It finds the devices on your network and builds the map in a setup wizard, then watches them (ping, HTTP, Home Assistant entities, TrueNAS, UniFi, Tailscale), keeps an availability and latency history, and alerts you when something goes down (ntfy, Telegram, Home Assistant, webhook). It runs on the host network so that it can see your LAN; everything stays on your server, with no account and no cloud. The first start opens the setup wizard.</Overview>
+  <Category>Network:Management Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:8467]/</WebUI>
+  <Icon>https://raw.githubusercontent.com/oskar-stierand/LuNetka/main/docs/brand/logo-512.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/oskar-stierand/LuNetka/main/website/img/en/flow-static.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/oskar-stierand/LuNetka/main/website/img/en/detail.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/oskar-stierand/LuNetka/main/website/img/en/wizard.webp</Screenshot>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/lunetka" Mode="rw" Description="Where LuNetka keeps its settings, password, history and change log." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Port" Target="LUNETKA_PORT" Default="8467" Mode="" Description="The port LuNetka listens on. The container uses the host network, so this is a port of the server itself and must be free. If you change it, change the port in the WebUI field too." Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="User ID" Target="PUID" Default="99" Mode="" Description="The server runs as this user, not as root (99 is Unraid's nobody). The data folder is given to it on start." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Group ID" Target="PGID" Default="100" Mode="" Description="The server runs with this group (100 is Unraid's users)." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Tailscale socket folder" Target="/var/run/tailscale" Default="" Mode="ro" Description="Optional. The folder on the server that holds tailscaled.sock (with the Tailscale plugin: /var/run/tailscale). LuNetka then shows which devices are online over Tailscale and whether directly or through a relay. Leave empty if you do not use Tailscale." Type="Path" Display="advanced" Required="false" Mask="false"/>
+</Container>
